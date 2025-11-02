@@ -1,0 +1,22 @@
+@font-face {
+    font-family: "Harry Potter";
+    src: url("fonts/Harry Potter.ttf");
+}
+
+body {
+    background: url("images/bg.png");
+    background-size: cover;
+    
+}
+.navigation a {
+    padding: 0 9%;
+    font-family: "Harry Potter";
+    font-size: 48px;
+}
+.navigation {
+    margin-top: 550px;
+}
+
+.main {
+    background-color: #000a;
+}
